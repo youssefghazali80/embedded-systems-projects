@@ -1,0 +1,15 @@
+# Intermediate compiler output (retain existing build recipes and firmware images)
+**/Debug/**/*.o
+**/Debug/**/*.obj
+**/Debug/**/*.d
+**/Debug/**/*.d_raw
+**/Debug/**/*.map
+**/Debug/**/*.lss
+**/Debug/**/*_linkInfo.xml
+
+# Local editor and OS state
+.DS_Store
+Thumbs.db
+
+/car engine and room temperature control/vehicle_sim
+/car engine and room temperature control/vehicle_sim.exe

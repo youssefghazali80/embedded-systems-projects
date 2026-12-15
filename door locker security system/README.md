@@ -2,6 +2,12 @@
 
 An educational ATmega32 exercise demonstrating a two-controller architecture, password interaction and actuator control.
 
+## Proteus circuit schematic
+
+![Dual-microcontroller door locker — original Proteus schematic](media/proteus-schematic.png)
+
+Original Proteus circuit screenshot showing the two ATmega32 controllers, keypad and LCD user interface, external EEPROM with pull-up resistors, motor driver and buzzer. The controllers implement the password interaction and actuator-control roles described below. This is a simulation schematic, not evidence of physical hardware validation.
+
 | Controller | Source | Role |
 | --- | --- | --- |
 | User interface (MC1) | [final_project_m1/](final_project_m1/) | Keypad, LCD, password interaction, UART and timer events |

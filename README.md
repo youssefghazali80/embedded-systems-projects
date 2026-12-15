@@ -15,6 +15,8 @@ A collection of embedded C and desktop C exercises covering AVR microcontrollers
 
 Each project directory contains its own README describing its source and hardware/build context.
 
+Original Proteus circuit screenshots are available in the project documentation: [temperature-controlled fan](fan_controller_with_temperature/#proteus-circuit-schematic), [ultrasonic distance measuring system](distance_measuring_system/#proteus-circuit-schematic), and [dual-microcontroller door locker](door%20locker%20security%20system/#proteus-circuit-schematic).
+
 ## Toolchains
 
 - AVR firmware: AVR-GCC, AVR libc and AVR binutils. The existing generated build recipes specify ATmega32. The configured clock differs per project; consult each README and original makefile.
